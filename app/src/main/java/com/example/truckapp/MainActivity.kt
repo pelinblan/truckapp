@@ -28,7 +28,7 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
-}
+} n
 
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
